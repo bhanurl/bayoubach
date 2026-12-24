@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" class="locked">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Gowri Gras</title>
+
+  <!-- What the group chat shows when someone sends the link -->
+  <meta property="og:title" content="Gowri Gras">
+  <meta property="og:description" content="Bayou Bach. New Orleans, February 11-14, 2027.">
+  <meta property="og:url" content="https://bhanurl.github.io/bayoubach/">
+  <meta property="og:image" content="https://bhanurl.github.io/bayoubach/link-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="paper/logo-swan.webp">
+  <link rel="stylesheet" href="style.css">
+  <script src="stitches.js" defer></script>
+  <script src="trip.js" defer></script>
+  <script src="collages.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+
+  <section class="gate" id="gate" aria-label="Front door">
+    <div id="floaters" aria-hidden="true"></div>
+    <div class="flyer">
+      <h1 aria-label="Gowri’s F*cking Bach Trip">
+        <img src="ink/title-gowris.svg" alt="">
+        <span>Bayou Bach, New Orleans</span>
+        <img src="ink/title-fcking.svg" alt="">
+        <span>February 11-14, 2027</span>
+        <img src="ink/title-bach-trip.svg" alt="">
+      </h1>
+      <form class="door" id="door">
+        <label for="password">PASSWORD</label>
+        <div>
+          <input id="password" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go">
+          <button>enter</button>
+        </div>
+        <p id="door-message" role="status"></p>
+      </form>
+    </div>
+    <button class="lfg" id="lfg" aria-label="LFG: change her mask">
+      <img class="lfg-mask" src="masks/05.webp" alt="">
+      <img class="lfg-word" src="ink/lfg.svg" alt="">
+    </button>
+  </section>
+
+  <nav id="nav" aria-label="Days">
+    <a class="thu" href="#thu">Thursday</a>
+    <a class="fri" href="#fri">Friday</a>
+    <a class="logo" href="#top" aria-label="Back to the top"><img src="paper/logo-swan.webp" alt=""></a>
+    <a class="sat" href="#sat">Saturday</a>
+    <a class="sun" href="#sun">Sunday</a>
+    <button class="swan" id="swan" aria-label="The swan shows where you are. Tap for confetti">
+      <span>
+        <img class="red" src="ink/nav-swan-red.webp" alt="">
+        <img class="black" src="ink/nav-swan-black.webp" alt="">
+      </span>
+    </button>
+  </nav>
+
+  <button class="menu-tab" id="menu-tab"><img src="ink/spark.webp" alt="">The Menu</button>
+
+  <header class="opening" id="top">
+    <h1>Gowri<br>Gras</h1>
+    <p>Bayou Bach, February 11-14<span><br>(four days, ten of us, one very good bride)</span></p>
+    <div class="pieces" id="opening"></div>
+  </header>
+
+  <main id="days"></main>
+
+  <section class="packing" id="packing">
+    <h2>Don’t you dare forget</h2>
+    <img class="piece" src="masks/24.webp" alt="" draggable="false" style="left: 4%; top: 210px; --tilt: -14deg">
+    <img class="piece" src="masks/35.webp" alt="" draggable="false" style="right: 4%; top: 270px; --tilt: 12deg">
+    <button class="folded" id="unfold" aria-expanded="false" aria-controls="packing-list">
+      <i></i><i></i><i></i>
+      <span>pack me<small>(tap to unfold)</small></span>
+    </button>
+    <div class="unfolded" id="packing-list">
+      <h3>The looks</h3>
+      <ul id="looks"></ul>
+      <button id="fold">fold it back up</button>
+    </div>
+  </section>
+
+  <div class="border sun"><canvas data-stitch="border"></canvas></div>
+
+  <footer>
+    <div class="lace">
+      <canvas data-stitch="lace" aria-hidden="true"></canvas>
+      <p>LAISSEZ LES BONS<br>TEMPS ROULER<em>See you soon</em></p>
+    </div>
+    <div class="party">
+      <div class="pieces" id="party" aria-label="The bridal party"></div>
+      <h2>Gowri Gras<br>meets<br>Galentines</h2>
+      <p>We can’t wait to celebrate with you.</p>
+    </div>
+  </footer>
+
+  <dialog class="menu" id="menu" aria-label="The full weekend menu">
+    <div class="menu-bar">
+      <i></i><i></i><i></i>
+      <button data-close>Close</button>
+    </div>
+    <div class="menu-links">
+      <img src="ink/spark.webp" alt="">
+      <a href="#thu">Thu</a>
+      <a href="#fri">Fri</a>
+      <a href="#sat">Sat</a>
+      <a href="#sun">Sun</a>
+      <img src="ink/spark.webp" alt="">
+    </div>
+    <div class="menu-body">
+      <div class="menu-title"><img src="ink/menu-gowri-gras.webp" alt="Gowri Gras"></div>
+      <div id="menu-days"></div>
+    </div>
+  </dialog>
+
+  <dialog class="board" id="board"></dialog>
+
+</body>
+</html>
